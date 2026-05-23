@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# System
+.DS_Store
+Thumbs.db
+
+# Generated artifacts
+models/*.joblib
+models/*.json
+outputs/metrics/*
+outputs/figures/*
+outputs/predictions/*
+!outputs/metrics/.gitkeep
+!outputs/figures/.gitkeep
+!outputs/predictions/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
